@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+  <title>Tarbiyah Daftar</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17865F"/><stop offset="0.55" stop-color="#0F6B4F"/><stop offset="1" stop-color="#00513B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="30" y1="24" x2="78" y2="84">
+      <stop offset="0" stop-color="#F1D27A"/><stop offset="0.5" stop-color="#C9A227"/><stop offset="1" stop-color="#9C7A12"/>
+    </linearGradient>
+    <linearGradient id="starFill" gradientUnits="userSpaceOnUse" x1="30" y1="24" x2="78" y2="84">
+      <stop offset="0" stop-color="#17865F"/><stop offset="1" stop-color="#00513B"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  <rect width="108" height="108" rx="24" fill="url(#glow)"/>
+  <g transform="translate(54 54) scale(1.25) translate(-54 -54)">
+    <path d="M54,23.5 L62.93,32.43 L75.57,32.43 L75.57,45.07 L84.5,54 L75.57,62.93 L75.57,75.57 L62.93,75.57 L54,84.5 L45.07,75.57 L32.43,75.57 L32.43,62.93 L23.5,54 L32.43,45.07 L32.43,32.43 L45.07,32.43 Z" fill="url(#starFill)" stroke="url(#gold)" stroke-width="2.6" stroke-linejoin="miter"/>
+    <path d="M34.9,64.9 L34.9,67.9 C43,67.1 49,68.5 54,72.1 C59,68.5 65,67.1 73.1,67.9 L73.1,64.9 Z" fill="url(#gold)"/>
+    <path d="M53.1,52.5 C49,49.1 43,48.1 36.5,48.9 L36.5,65.9 C43,65.1 49,66.1 53.1,69.5 Z M54.9,52.5 C59,49.1 65,48.1 71.5,48.9 L71.5,65.9 C65,65.1 59,66.1 54.9,69.5 Z" fill="#FFF7E6"/>
+    <path d="M49.8,55.1 Q45,53.2 39.8,52.9 M58.2,55.1 Q63,53.2 68.2,52.9 M49.8,58.5 Q45,56.6 39.8,56.3 M58.2,58.5 Q63,56.6 68.2,56.3 M49.8,61.9 Q45,60 39.8,59.7 M58.2,61.9 Q63,60 68.2,59.7" fill="none" stroke="#D9C79A" stroke-width="0.7" stroke-linecap="round"/>
+    <path d="M53.1,33.97 A5.9,5.9 0 1,0 59.38,42.23 A5.2,5.2 0 0,1 53.1,33.97 Z" fill="url(#gold)"/>
+  </g>
+</svg>

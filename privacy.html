@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Tarbiyah Daftar</title>
+<meta name="description" content="Tarbiyah Daftar: a free madrasa register for salah, students and families.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header>
+  <div class="bar"><a href="index.html" aria-label="Tarbiyah Daftar home"><img src="logo.svg" alt=""></a><a class="brand" href="index.html">Tarbiyah Daftar</a></div>
+  <nav><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy policy</a><a href="terms.html">Terms of use</a></nav>
+</header>
+<main id="main-content"><div class="card">
+<h1>Privacy policy</h1>
+<p class="lead">Last updated: 12 December 2026</p>
+<p>Tarbiyah Daftar ("the app") is a register for madrasas. This policy explains what the app handles, where it is kept and who can see it.</p>
+<h2>Where the data lives</h2>
+<p>Each madrasa's data is kept in Google Sheets and Google Drive in the madrasa's own Google account, the account of its administrator ("Hazrat"). The app's server is a Google Apps Script that runs in that same account. The developer does not keep a copy of any madrasa's data and does not run any other server.</p>
+<h2>What the app handles</h2>
+<ul>
+  <li><b>Students:</b> name, father's or guardian's name, date of birth, gender, an optional photo, admission details (such as admission date, previous madrasa or school, address and PIN code, and care notes the madrasa chooses to record), and each day's salah record.</li>
+  <li><b>Parents and teachers:</b> mobile number, a PIN (stored only as a salted hash), and the device's notification token.</li>
+  <li><b>Administrator:</b> the Google account email, used only to confirm that the person signing in owns the madrasa's data.</li>
+  <li><b>Aadhaar QR code (optional):</b> when the madrasa scans the QR code on an Aadhaar card, the phone reads it on the device and fills in name, father's name, date of birth, gender, address and PIN code. The Aadhaar number is never read, sent or stored, and the scan itself is not kept.</li>
+</ul>
+<h2>Google user data</h2>
+<p>The app uses Google APIs only inside the administrator's own Google account, and only to run the madrasa's register:</p>
+<ul>
+  <li><b>Google Sign-In</b> (name and email address): to confirm that the administrator owns the madrasa's data.</li>
+  <li><b>Google Sheets:</b> to read and write the madrasa's register.</li>
+  <li><b>Google Drive</b> (only files the app itself creates): to store student photos and the register.</li>
+  <li><b>Firebase Cloud Messaging:</b> to send notifications to the madrasa's own users.</li>
+</ul>
+<p>This data is not used for advertising, is not sold, and is not transferred to anyone else. The developer does not keep a copy of madrasa records. Access is controlled by the madrasa administrator, with role-based access for authorized users. Tarbiyah Daftar's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Who can see it</h2>
+<ul>
+  <li>The madrasa's administrator can see the whole register.</li>
+  <li>A parent sees only their own children's records, plus class figures such as averages and trends that do not identify other children.</li>
+  <li>Google stores the data as part of the madrasa's Google account under Google's own terms. Notifications are delivered through Firebase Cloud Messaging.</li>
+</ul>
+<p>The app has no advertising and no analytics or tracking. Data is never sold or shared with anyone else.</p>
+<h2>Children</h2>
+<p>Children do not use the app themselves. Their records are kept by the madrasa, which collects them from parents at admission.</p>
+<h2>Notifications</h2>
+<p>The app uses a device notification token to deliver reminders and other madrasa notifications through Firebase Cloud Messaging. Android notification permission can be disabled in the phone's app settings.</p>
+<h2>Keeping and deleting data</h2>
+<p>The madrasa decides how long to keep its records. The administrator can delete student records and madrasa data from the app or from the madrasa's Google resources. A parent who wants a child's data corrected or deleted should contact the madrasa, which can make the change in the app or in its Google Drive. The madrasa can also turn on automatic clean-up of old activity logs and unused photos. When the app is uninstalled, the PIN session and cached copies on that phone are removed.</p>
+<h2>Security</h2>
+<p>All traffic uses HTTPS. PINs are stored only as salted hashes, and sign-in attempts are rate-limited. Access is checked on the server for every request according to the user's role.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:madrasaomasjideayesha@gmail.com">madrasaomasjideayesha@gmail.com</a>. Questions about a child's record should go to the madrasa first.</p>
+<p class="note">If this policy changes, the new version will be posted on this page with a new date.</p>
+</div></main>
+<footer>Tarbiyah Daftar · Contact: <a href="mailto:madrasaomasjideayesha@gmail.com">madrasaomasjideayesha@gmail.com</a></footer>
+</body>
+</html>
